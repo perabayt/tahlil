@@ -1,0 +1,24 @@
+{
+  "name": "TAHLİL · Belediye laboratuvarları için laboratuvar yönetimi",
+  "short_name": "Tahlil",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#07182a",
+  "theme_color": "#1d5fa0",
+  "icons": [
+    {
+      "src": "simge-kutu-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "simge-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
